@@ -1,0 +1,86 @@
+/* Cosas simples */
+body {
+    font-family: Arial;
+    background-color: #f5f5dc;
+    color: black;
+}
+
+/* Encabezado */
+header {
+    background-color: brown;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+h1 {
+    font-size: 30px;
+}
+
+ul {
+  display: flex;
+  flex-wrap: wrap; /* Permite que los elementos bajen si no hay espacio */
+  justify-content: space-around; /* Distribuye el espacio de forma uniforme */
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+li {
+  flex: 1; /* Hace que todos los elementos tengan el mismo ancho */
+  min-width: 120px; /* Evita que se compriman demasiado */
+}
+
+ a {
+    color: white;
+    text-decoration: none;
+    background-color: brown;
+    padding: 8px 12px;
+    margin: 5px;
+    list-style: none;
+}
+
+/* Secciones */
+section {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-left: 5px solid brown;
+}
+
+aside {
+    background-color: white;
+    margin: 15px;
+    padding: 15px;
+    border-left: 5px solid orange;
+}
+
+/* Títulos */
+h2 {
+    color: brown;
+    font-size: 22px;
+}
+
+h3 {
+    color: orange;
+    font-size: 18px;
+    margin-top: 15px;
+    background-color: #ffe4b5;
+    padding: 5px;
+}
+
+/* Imágenes */
+img {
+    width: 200px;
+    margin: 10px;
+}
+
+/* Pie de página */
+footer {
+    background-color: brown;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    margin-top: 15px;
+}
+
